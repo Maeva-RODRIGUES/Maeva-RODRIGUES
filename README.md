@@ -48,7 +48,6 @@ Ex-RH reconvertie dans la tech, je construis aujourd'hui des pipelines et des pl
 
 **Data Engineering**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Scala](https://img.shields.io/badge/Scala-E32F27?style=flat&logo=scala&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=database&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
 ![Apache Iceberg](https://img.shields.io/badge/Apache%20Iceberg-3E4C5E?style=flat&logo=apache&logoColor=white)
@@ -67,6 +66,7 @@ Ex-RH reconvertie dans la tech, je construis aujourd'hui des pipelines et des pl
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 **Back-End**  
+![Scala](https://img.shields.io/badge/Scala-E32F27?style=flat&logo=scala&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=flat&logo=quarkus&logoColor=white)
 ![Apache Pekko](https://img.shields.io/badge/Apache%20Pekko-E32F27?style=flat&logo=apache&logoColor=white)
@@ -76,6 +76,8 @@ Ex-RH reconvertie dans la tech, je construis aujourd'hui des pipelines et des pl
 
 **En exploration** : Rust
 
+![Top Langs](https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Maeva-RODRIGUES&layout=compact&theme=radical&hide=html,css,makefile,vue)
+
 ---
 
 ## 📫 Me retrouver
@@ -84,6 +86,3 @@ Ex-RH reconvertie dans la tech, je construis aujourd'hui des pipelines et des pl
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-FFCC00?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/maero33)
 
 ⚡ **Fun fact :** je suis obsédée par l'organisation, l'efficacité et l'automatisation. Si quelque chose peut être automatisé… il y a de fortes chances que j'aie envie d'essayer. 😄
-
-
-
