@@ -16,7 +16,7 @@ Ex-RH reconvertie dans la tech, je construis aujourd'hui des pipelines et des pl
 
 ## 🚀 Projets Data
 
-- ⚡ [**WattLake**](https://github.com/Maeva-RODRIGUES/wattlake) *(en cours)*  
+- ⚡ [**WattLake**](https://github.com/Maeva-RODRIGUES/wattlake)  
   Plateforme Lakehouse sur les données publiques du mix électrique français · Iceberg · Nessie · Trino · Airflow · Kubernetes
 
 - 🔄 [**Churn Data Platform**](https://github.com/Maeva-RODRIGUES/churn-data-platform/tree/develop) *(en cours)*
