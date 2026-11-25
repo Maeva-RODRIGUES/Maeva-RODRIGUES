@@ -76,7 +76,7 @@ Ex-RH reconvertie dans la tech, je construis aujourd'hui des pipelines et des pl
 
 **En exploration** : Rust
 
-![Top Langs](https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Maeva-RODRIGUES&layout=compact&theme=radical&hide=html,css,makefile,vue)
+![Top Langs](https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Maeva-RODRIGUES&layout=compact&theme=radical&hide=html,css,makefile,vue,jupyter%20notebook)
 
 ---
 
