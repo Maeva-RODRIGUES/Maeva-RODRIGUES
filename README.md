@@ -2,7 +2,7 @@
 
 ## 📊 Data Engineer en alternance chez Skeepers
 
-Ex-RH reconvertie dans la tech, je construis aujourd'hui des pipelines et des plateformes de données : ingestion, modélisation en couches (Bronze / Silver / Gold), qualité des données et orchestration.
+Data Engineer en alternance chez Skeepers · Python, SQL, dbt, Lakehouse · ex-RH reconvertie
 
 ```
 2024 ─────── Titre Pro Développeur Web et Web Mobile (bac +2)
