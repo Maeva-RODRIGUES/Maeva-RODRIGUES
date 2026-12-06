@@ -89,12 +89,6 @@ Ex-RH reconvertie dans la tech, je construis aujourd'hui des pipelines et des pl
 
 ---
 
-## 🤖 Comment je travaille avec l'IA
-
-J'utilise Claude Code sur mes projets personnels. J'écris les spécifications, je relis les plans et le code de l'agent, et je valide chaque pull request. Chaque projet indique ce qui a été délégué, et je peux expliquer chaque choix d'architecture.
-
----
-
 ## 📫 Me retrouver
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maeva-rodrigues/)
